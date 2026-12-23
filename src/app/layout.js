@@ -24,9 +24,9 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="bg-blue-300 min-h-full">
-        <div className="flex flex-col min-h-screen">
+        <div className="flex flex-col  min-h-screen">
           <NavBar />
-          <main className="flex-1">{children}</main>
+          <main className="flex-1 flex flex-col">{children}</main>
         </div>
       </body>
     </html>
