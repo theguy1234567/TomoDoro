@@ -63,27 +63,35 @@ function FocusTimer() {
   const seconds = remaining % 60;
 
   return (
-    <div className="flex flex-col w-full justify-center items-center">
-      <h1 className="text-9xl font-mono p">
-        {String(minutes).padStart(2, "0")}:{String(seconds).padStart(2, "0")}
-      </h1>
+    <>
+      <div className="flex  flex-col  justify-center items-center">
+        <h1 className="text-9xl  font-app text-shadow-lg p">
+          {String(minutes).padStart(2, "0")}:{String(seconds).padStart(2, "0")}
+        </h1>
 
-      <p>Status: {status}</p>
-
-      <div className="bg-blue-700 flex justify-between w-100 rounded-t-2xl p-5">
+        {/* <p>Status: {status}</p> */}
+      </div>
+      <div className="bg-gray-500/20 flex justify-between w-60 rounded-4xl py-2 px-2 mt-5">
         {status !== "running" && status !== "completed" && (
           <button
-            className="rounded-2xl bg-blue-300 px-4 py-2"
+            className="rounded-full bg-blue-300/5 hover:bg-blue-300/30  px-4 py-2"
             onClick={startTimer}
           >
             {status === "paused" ? "Resume" : "Start"}
           </button>
         )}
 
-        {status === "running" && <button onClick={pauseTimer}>Pause</button>}
+        {status === "running" && (
+          <button
+            className="rounded-full bg-blue-300/5 hover:bg-blue-300/30  px-4 py-2"
+            onClick={pauseTimer}
+          >
+            Pause
+          </button>
+        )}
 
         <button
-          className="rounded-2xl bg-blue-300 px-4 py-2"
+          className="rounded-full bg-blue-300/5 hover:bg-blue-300/30  px-4 py-2"
           onClick={resetTimer}
         >
           Reset
@@ -93,7 +101,7 @@ function FocusTimer() {
           <p>Congratulations! Focus session completed!</p>
         )}
       </div>
-    </div>
+    </>
   );
 }
 
