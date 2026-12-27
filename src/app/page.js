@@ -6,8 +6,6 @@ import Link from "next/link";
 function Page() {
   return (
     <main className="min-h-screen bg-background text-foreground">
-      
-
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-8 py-20 md:py-32 grid md:grid-cols-2 gap-16 items-center">
         <div>
@@ -65,6 +63,49 @@ function Page() {
             <span className="border border-primary/30 px-8 py-3 rounded-full">
               Reset
             </span>
+          </div>
+        </div>
+      </section>
+      {/* Features */}
+      <section id="features" className="bg-component/30 py-24 px-8 rounded-2xl">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-primary font-medium mb-3">WHAT YOU GET</p>
+            <h2 className="text-4xl font-app font-bold">Make focus a habit.</h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                icon: "⏱️",
+                title: "Focus Timer",
+                description:
+                  "Work in dedicated sessions with customizable focus and break durations.",
+              },
+              {
+                icon: "📊",
+                title: "Track Progress",
+                description:
+                  "See your daily and monthly focus sessions and understand your habits.",
+              },
+              {
+                icon: "🎨",
+                title: "Your Workspace",
+                description:
+                  "Customize wallpapers, fonts, and themes to create your ideal focus environment.",
+              },
+            ].map((feature) => (
+              <div
+                key={feature.title}
+                className="bg-background rounded-2xl p-8 border border-primary/10 hover:border-primary/40 transition"
+              >
+                <span className="text-4xl">{feature.icon}</span>
+                <h3 className="text-xl font-bold mt-6 mb-3">{feature.title}</h3>
+                <p className="text-foreground/65 leading-relaxed">
+                  {feature.description}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
