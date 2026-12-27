@@ -109,6 +109,28 @@ function Page() {
           </div>
         </div>
       </section>
+      {/* Bottom CTA */}
+      <section id="about" className="py-24 px-8 text-center">
+        <h2 className="text-4xl md:text-5xl font-app font-bold">
+          Your focus. Your journey.
+        </h2>
+
+        <p className="text-foreground/60 mt-5 mb-9">
+          Start small. Stay consistent. Make progress.
+        </p>
+
+        <Link
+          href="/main"
+          className="inline-block bg-primary text-white px-8 py-4 rounded-full hover:opacity-90 transition"
+        >
+          Get started →
+        </Link>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-primary/10 py-8 text-center text-sm text-foreground/50">
+        © {new Date().getFullYear()} FocusQuest. Built for better focus.
+      </footer>
     </main>
   );
 }
