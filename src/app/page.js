@@ -1,15 +1,74 @@
+"use client";
+
 import React from "react";
+import Link from "next/link";
 
 function Page() {
   return (
-    <>
-      <div>
-        <h1>This is focusQuest </h1>
-        <h1>
-          check <a href="/main">main</a>{" "}
-        </h1>
-      </div>
-    </>
+    <main className="min-h-screen bg-background text-foreground">
+      
+
+      {/* Hero */}
+      <section className="max-w-7xl mx-auto px-8 py-20 md:py-32 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <span className="inline-block px-4 py-2 rounded-full bg-component/40 text-primary text-sm mb-6">
+            Your space to focus ✦
+          </span>
+
+          <h2 className="text-5xl md:text-7xl font-bold leading-tight font-app">
+            Less distraction.
+            <span className="text-primary block">More intention.</span>
+          </h2>
+
+          <p className="text-lg text-foreground/70 mt-7 max-w-lg leading-relaxed">
+            FocusQuest helps you build better focus habits, track your progress,
+            and make every session count. One session at a time.
+          </p>
+
+          <div className="flex flex-wrap gap-4 mt-9">
+            <Link
+              href="/main"
+              className="bg-primary text-white px-7 py-3.5 rounded-full font-medium hover:scale-105 transition"
+            >
+              Start focusing →
+            </Link>
+
+            <a
+              href="#features"
+              className="border border-primary/30 px-7 py-3.5 rounded-full hover:bg-primary/10 transition"
+            >
+              Explore features
+            </a>
+          </div>
+        </div>
+
+        {/* Timer Preview */}
+        <div className="bg-component/30 border border-primary/20 rounded-3xl p-8 md:p-12 shadow-xl">
+          <div className="flex justify-between items-center mb-12">
+            <span className="text-sm font-medium">FOCUS SESSION</span>
+            <span className="bg-primary/15 text-primary px-3 py-1 rounded-full text-xs">
+              Deep Work
+            </span>
+          </div>
+
+          <div className="text-center py-8">
+            <p className="text-7xl md:text-8xl font-app text-primary">25:00</p>
+            <p className="text-foreground/60 mt-4">
+              Your next breakthrough starts here.
+            </p>
+          </div>
+
+          <div className="flex justify-center gap-4 mt-8">
+            <span className="bg-primary text-white px-8 py-3 rounded-full">
+              Start session
+            </span>
+            <span className="border border-primary/30 px-8 py-3 rounded-full">
+              Reset
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }
 
