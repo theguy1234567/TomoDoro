@@ -96,6 +96,12 @@ function FocusTimer() {
         >
           Reset
         </button>
+        <button
+          className="rounded-full bg-blue-300/5 hover:bg-blue-300/30  px-4 py-2"
+          onClick={resetTimer}
+        >
+          Save
+        </button>
 
         {status === "completed" && (
           <p>Congratulations! Focus session completed!</p>

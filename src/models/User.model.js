@@ -5,38 +5,50 @@ const UserSchema = new mongoose.Schema(
     username: {
       type: String,
       trim: true,
-      default: "NewUser",
-      required: true,
+      default: "Noname123",
     },
+
     email: {
       type: String,
       unique: true,
       lowercase: true,
       trim: true,
-    },
-    password: {
-      type: String,
-      unique: true,
       required: true,
     },
-    subscription: {
+
+    passwordHash: {
+      type: String,
+      required: true,
+      select: false, //so that the it wont return the hashed password
+    },
+
+    isPremium: {
       type: Boolean,
       default: false,
     },
-    wallpaper: {
-      type: String,
-      default:
-        "https://unsplash.com/photos/boats-on-chicago-river-at-dusk-Ujq81gKtv_c",
+
+    totalSessions: {
+      type: Number,
+      default: 0,
     },
-    theme: {
-      type: String,
-      enum: ["Light", "Dark"],
-      default: "Light",
+
+    totalFocusSeconds: {
+      type: Number,
+      default: 0,
+    },
+    currentStreak: {
+      type: Number,
+      default: 0,
+    },
+
+    longestStreak: {
+      type: Number,
+      default: 0,
     },
   },
   { timestamps: true },
 );
 
-const User = mongoose.models.users || mongoose.model("users", UserSchema);
+const User = mongoose.models.User || mongoose.model("User", UserSchema);
 
 export default User;
