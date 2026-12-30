@@ -33,7 +33,7 @@ export async function POST(req) {
       );
     }
     //hasing password
-    const salt = await bcrypt.genSalt(20);
+    const salt = await bcrypt.genSalt(12);
     console.log("generating salt");
 
     const hashedPassword = await bcrypt.hash(password, salt);
