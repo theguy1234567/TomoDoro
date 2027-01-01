@@ -20,7 +20,7 @@ const SessionSchema = new mongoose.Schema(
       trim: true,
     },
 
-    // Planned focus duration in seconds this is usefull to get the state completed or not
+    // Planned focus duration in seconds this is usefull to get the state completed
     targetDurationSeconds: {
       type: Number,
       required: true,
