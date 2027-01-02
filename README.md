@@ -49,7 +49,7 @@ Open [http://localhost:3000](http://localhost:3000) to access the application.
 
 ## Project Status
 
-Currently under development. 🚧
+Currently under development. 
 
 ---
 
